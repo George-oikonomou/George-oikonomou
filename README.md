@@ -36,6 +36,30 @@
 
 ---
 
+<h2 align="center">Projects</h2>
+
+### 🌐 Web
+- [**EscapeAll Notifier**](https://github.com/George-oikonomou/EscapeAll-Notifier-Laravel) - Browse escape rooms in Greece and get an email when new slots open. Laravel, Playwright. <a href="https://escapenotifier.laravel.cloud">Live site</a>
+- [**Bookies**](https://github.com/George-oikonomou/Shopranos) - Online bookstore, 3rd place at the Digital Commerce Hackathon 2024. Vue.js. <a href="https://trial-2090.shopranos.eu/">Live site</a>
+- [**HuaGrades**](https://github.com/George-oikonomou/HuaGrades-Laravel) - Student grades and course statistics with charts. Laravel, MySQL.
+- [**WebLibrary**](https://github.com/George-oikonomou/WebLibrary) - Small library for adding and searching books. Node.js, SQLite.
+
+### 📊 Data & AI
+- [**Link Prediction**](https://github.com/George-oikonomou/Graph-Data-Technologies-and-Applications) - Predicts missing citations between papers, from simple heuristics to a graph neural network. Python, PyTorch.
+
+### 📱 Apps & Tools
+- [**Medication App**](https://github.com/George-oikonomou/MedicationApp-Android) - Tracks prescriptions and daily doses. Android, Java.
+- [**Calendar App**](https://github.com/George-oikonomou/projectForJava2) - Desktop calendar for ICS files, with reminders. Java Swing.
+- [**Podcast Generator**](https://github.com/George-oikonomou/podcast-generator) - GitHub Action that turns a YAML file into a podcast feed. Python, Docker.
+
+### 🎓 University
+- [**Olympic Games Database**](https://github.com/George-oikonomou/database-assignment-olympics) - Database design and queries. Oracle SQL.
+- [**PAM and Gray Code**](https://github.com/George-oikonomou/python-pam) - Signal waveforms and their power spectrum. Python.
+- [**Double-Ended Queue**](https://github.com/George-oikonomou/DoubleEndedQueueProject) - Generic deque on a circular array, with tests. Java.
+- [**CarSharing Analysis**](https://github.com/George-oikonomou/car-sharing) - Use-case analysis of a car rental platform. UML.
+
+---
+
 <h2 align="center">Technologies & Tools</h2>
 
 <p align="center">
